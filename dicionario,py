@@ -1,0 +1,5 @@
+aluno = {"Nome": "Carlos",
+         "Idade": 30,
+         "Curso": "Ciência dae Dados",} 
+
+print(aluno)
